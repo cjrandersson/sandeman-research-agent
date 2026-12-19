@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "scope": "Fiktiv XML-validering i en verksamhet",
+  "hypotheses": [
+    {
+      "id": "H-001",
+      "claim": "Ett manuellt uppslag fördröjer felsökning av avvisade batcher.",
+      "buyer": "Driftansvarig",
+      "workflow": "Öppna felrapport, jämför kod mot katalog, fråga supporten.",
+      "gap": "Okänd frekvens och tidsåtgång.",
+      "nextProof": "Visa det senaste fallet och vad katalogen inte kunde svara på.",
+      "evidence": [
+        {
+          "role": "supports",
+          "url": "https://example.com/manual#errors",
+          "root": "exempel-logg",
+          "observation": "Ett uppslag krävde support.",
+          "locator": "Avsnitt: Avvikelser",
+          "rootBasis": "Separat fiktivt underlag, markerat för demon."
+        },
+        {
+          "role": "supports",
+          "url": "https://example.com/blog",
+          "root": "exempel-logg",
+          "observation": "Bloggen återger samma händelse.",
+          "locator": "Avsnitt: Avvikelser",
+          "rootBasis": "Separat fiktivt underlag, markerat för demon."
+        },
+        {
+          "role": "context",
+          "url": "https://example.org/forum",
+          "root": null,
+          "observation": "Källan bakom uppgiften är okänd.",
+          "locator": "Avsnitt: Avvikelser",
+          "rootBasis": null
+        }
+      ]
+    },
+    {
+      "id": "H-002",
+      "claim": "En felkod utan maskinläsbar orsak kan motivera ett uppslag med källhänvisning.",
+      "buyer": "Driftansvarig",
+      "workflow": "Öppna felrapport, jämför kod mot katalog, fråga supporten.",
+      "gap": "Okänd frekvens och tidsåtgång.",
+      "nextProof": "Visa det senaste fallet och vad katalogen inte kunde svara på.",
+      "evidence": [
+        {
+          "role": "supports",
+          "url": "https://example.com/manual#errors",
+          "root": "exempel-logg",
+          "observation": "Ett uppslag krävde support.",
+          "locator": "Avsnitt: Avvikelser",
+          "rootBasis": "Separat fiktivt underlag, markerat för demon."
+        },
+        {
+          "role": "supports",
+          "url": "https://example.org/observation",
+          "root": "exempel-intervju",
+          "observation": "En annan fiktiv organisation beskriver en liknande situation.",
+          "locator": "Avsnitt: Avvikelser",
+          "rootBasis": "Separat fiktivt underlag, markerat för demon."
+        }
+      ]
+    },
+    {
+      "id": "H-003",
+      "claim": "Alla avvisade batcher kräver manuell tolkning.",
+      "buyer": "Driftansvarig",
+      "workflow": "Öppna felrapport, jämför kod mot katalog, fråga supporten.",
+      "gap": "Okänd frekvens och tidsåtgång.",
+      "nextProof": "Visa det senaste fallet och vad katalogen inte kunde svara på.",
+      "evidence": [
+        {
+          "role": "supports",
+          "url": "https://example.com/manual#errors",
+          "root": "exempel-logg",
+          "observation": "Ett uppslag krävde support.",
+          "locator": "Avsnitt: Avvikelser",
+          "rootBasis": "Separat fiktivt underlag, markerat för demon."
+        },
+        {
+          "role": "challenges",
+          "url": "https://example.net/playbook",
+          "root": "exempel-rutin",
+          "observation": "En fiktiv rutin visar ett fall som redan löses automatiskt.",
+          "locator": "Avsnitt: Avvikelser",
+          "rootBasis": "Separat fiktivt underlag, markerat för demon."
+        }
+      ]
+    }
+  ]
+}

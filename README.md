@@ -4,14 +4,25 @@ Sändeman är en researchmetod för att hitta tidiga B2B-problem som är värda 
 
 ## Status · 2026-12-19
 
-- **Finns idag:** [researchhandbok](WEEKLY_RESEARCH_HANDBOOK.md), [svensk introduktion](docs/SANDEMAN_PA_SVENSKA.md) och tekniska designförslag. Det finns ingen körbar researchmotor, inga källkopplingar och inga verifierade historiska tester i repot.
+- **Finns idag:** en lokal [pilot-CLI](#prova-piloten) som gör manuella fynd jämförbara och pekar ut nästa steg, plus [researchhandbok](WEEKLY_RESEARCH_HANDBOOK.md), [svensk introduktion](docs/SANDEMAN_PA_SVENSKA.md) och tekniska designförslag. Den hämtar inte källor själv. Det finns inga källkopplingar, automatiska marknadsskanningar eller verifierade historiska tester.
 - **Låst inriktning:** Founder Opportunity, med fokus på företagsinfrastruktur och framväxande B2B-programvara. Se [besluten](docs/DECISIONS.md).
-- **Nästa steg:** Kör [det manuella pilottestet](docs/PILOT.md). Bygg inget innan testet visar vilket manuellt steg som är värt att automatisera.
+- **Nästa steg:** Kör [pilottestet](docs/PILOT.md) på ett verkligt arbetsflöde innan vi automatiserar mer.
 
 | Ägare | Nästa steg |
 | --- | --- |
 | @cjrandersson | Välj ett arbetsflöde, jämför två korta scanpass med vanlig research och validera den bästa hypotesen. |
 | Codex | Ingen implementation före beslutet efter piloten. |
+
+## Prova piloten
+
+Node.js 22 eller senare. Inga paket, API-nycklar eller nätverksanrop.
+
+```sh
+node bin/sandeman.mjs examples/pilot.synthetic.json
+node --test
+```
+
+Demon visar tre utfall: samla bättre belägg, boka ett valideringssamtal eller pröva ett motbevis. Se [indata och regler](docs/PILOT.md#kör-den-lokala-rapporten). Verktyget verifierar inte källorna åt dig.
 
 ## Läs vidare
 

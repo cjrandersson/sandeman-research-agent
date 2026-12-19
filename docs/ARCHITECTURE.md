@@ -1,6 +1,6 @@
 # Sändeman Core Architecture
 
-> Status: design proposal, not a running implementation. The [manual pilot](PILOT.md) comes first.
+> Status: the full architecture below is a design proposal. Only the [local pilot CLI](PILOT.md#kör-den-lokala-rapporten) is implemented: manual input, evidence grouping and a next-step report. It does not ingest sources or perform historical replay.
 
 ## Purpose
 

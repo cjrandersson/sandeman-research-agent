@@ -94,7 +94,7 @@ This ownership rule is part of the same maintenance contract as D-011: a project
 
 ### D-013 — Manual pilot before implementation
 
-Follow the [pilot procedure](PILOT.md) before adding connectors, scoring, or a dashboard. Keep README focused on what exists, what is a proposal, the next validation step and its owner. The old sprint is not current status and does not belong in README. Preserve D-001–D-010 as design decisions, not claims of shipped features.
+Follow the [pilot procedure](PILOT.md) before adding connectors, scoring, or a dashboard. A local CLI may validate manually recorded observations and propose a next research step; it must not claim to verify the evidence. Keep README focused on what exists, what is a proposal, the next validation step and its owner. The old sprint is not current status and does not belong in README. Preserve D-001–D-010 as design decisions, not claims of shipped features.
 
 ## Pending
 
