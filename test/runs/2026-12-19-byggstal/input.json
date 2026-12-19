@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "synthetic": false,
+  "scope": "Återbruk av stålbalkar och pelare i svenska byggprojekt",
+  "hypotheses": [
+    {
+      "id": "STAL-01",
+      "claim": "Återbrukat konstruktionsstål har faktiskt byggts in i fler än ett svenskt projekt.",
+      "buyer": "Möjlig samtalspart: entreprenörens projektledare.",
+      "workflow": "Identifiera material, dokumentera egenskaper och följa om det faktiskt monteras.",
+      "gap": "Fallrapporter visar exempel, inte hur vanligt det är eller vem som skulle köpa ett verktyg.",
+      "nextProof": "Jämför ett genomfört projekt med ett där återbruket inte blev av. Vad avgjorde?",
+      "evidence": [
+        {
+          "role": "supports",
+          "url": "https://www.catena.se/om-oss/pressrum/artiklar/eab-vinner-catenas-aterbruksjakt-med-banbrytande-stallosning/",
+          "root": "san-sac-linkoping",
+          "locator": "Inledningen och avsnittet om stålet från Karlatornet",
+          "observation": "Catena beskriver fem bärande pelare till den färdigställda logistikanläggningen för San Sac.",
+          "rootBasis": "Byggherrens beskrivning av det specifika projektet."
+        },
+        {
+          "role": "supports",
+          "url": "https://www.eab.se/eab-vinner-catenas-aterbruksjakt-med-banbrytande-stallosning/",
+          "root": "san-sac-linkoping",
+          "locator": "Inledningen och avsnittet om stålet från Karlatornet",
+          "observation": "EAB beskriver samma fem pelare i samma fastighet.",
+          "rootBasis": "Entreprenörens beskrivning av samma projekt, inte ett andra införande."
+        },
+        {
+          "role": "supports",
+          "url": "https://www.sbuf.se/projektresultat/projekt?id=59d678d0-ac50-41f4-95da-0314f881a45e",
+          "root": "skanska-stena-flaktrum",
+          "locator": "Sammanfattning",
+          "observation": "Projektredovisningen beskriver ett fläktrum som byggdes med kvalitetssäkrat återbrukat stål.",
+          "rootBasis": "Separat utfört projekt, redovisat av projektet."
+        },
+        {
+          "role": "supports",
+          "url": "https://www.ri.se/sv/expertisomraden/cirkular-omstallning/cirkulara-kartan/stena-stal",
+          "root": "skanska-stena-flaktrum",
+          "locator": "Projektets startskott",
+          "observation": "RISE beskriver fläktrummet med återbrukad balk.",
+          "rootBasis": "Samma fläktrum som i SBUF:s projektredovisning."
+        },
+        {
+          "role": "context",
+          "url": "https://www.ncc.se/om-ncc/media/nyheter/nccs-storskaliga-aterbruksinventering-banar-vag-for-cirkulart-byggande/",
+          "root": null,
+          "locator": "Inventeringens resultat för Ekelund 1",
+          "observation": "NCC beskriver inventering och potential. Det citerade underlaget bevisar inte att stålet byggts in på nytt.",
+          "rootBasis": null
+        }
+      ]
+    },
+    {
+      "id": "STAL-02",
+      "claim": "Vägen från provningsunderlag till godkännande är ett återkommande problem som någon vill betala för att lösa.",
+      "buyer": "Möjlig köpare: entreprenör eller stålleverantör.",
+      "workflow": "Samla spårbarhet, provningsresultat och granskningsbeslut.",
+      "gap": "Inga oberoende kundbelägg för tidsförlust, budget eller vilket steg som inte redan fungerar.",
+      "nextProof": "Be två projekt visa en faktisk överlämning som bromsade arbetet och vem som bar kostnaden.",
+      "evidence": [
+        {
+          "role": "context",
+          "url": "https://www.boverket.se/sv/byggande/cirkular-ekonomi/vagledning/barverksdelar/bedomning-skick/",
+          "root": "boverket",
+          "locator": "Befintlig dokumentation och bedömning av skick",
+          "observation": "Boverket beskriver att tillgång på dokumentation påverkar provningsomfattningen.",
+          "rootBasis": "Myndighetens vägledning, inte ett belägg för leverantörsval eller betalningsvilja."
+        },
+        {
+          "role": "context",
+          "url": "https://www.sbuf.se/projektresultat/projekt?id=59d678d0-ac50-41f4-95da-0314f881a45e",
+          "root": "skanska-stena-flaktrum",
+          "locator": "Sammanfattning",
+          "observation": "Projektredovisningen beskriver ett fläktrum som byggdes med kvalitetssäkrat återbrukat stål.",
+          "rootBasis": "Separat utfört projekt, redovisat av projektet."
+        },
+        {
+          "role": "context",
+          "url": "https://www.ncc.se/om-ncc/media/nyheter/nccs-storskaliga-aterbruksinventering-banar-vag-for-cirkulart-byggande/",
+          "root": null,
+          "locator": "Inventeringens resultat för Ekelund 1",
+          "observation": "NCC beskriver inventering och potential. Det citerade underlaget bevisar inte att stålet byggts in på nytt.",
+          "rootBasis": null
+        }
+      ]
+    },
+    {
+      "id": "STAL-03",
+      "claim": "De här projekten visar användning men har inga dokumenterade exempel på kvalitetssäkring före inbyggnad.",
+      "buyer": "Möjlig samtalspart: kvalitetsansvarig eller leverantör.",
+      "workflow": "Jämför dokumenterat provningsunderlag med rapporterad inbyggnad.",
+      "gap": "En dokumenterad process bevisar inte att alla projekt följer samma metod.",
+      "nextProof": "Stryk det generella påståendet. Undersök i stället var underlaget faktiskt brister mellan aktörerna.",
+      "evidence": [
+        {
+          "role": "challenges",
+          "url": "https://www.sbuf.se/projektresultat/projekt?id=59d678d0-ac50-41f4-95da-0314f881a45e",
+          "root": "skanska-stena-flaktrum",
+          "locator": "Sammanfattning",
+          "observation": "Projektet redovisar att Stena Stål kvalitetssäkrade materialet före leverans.",
+          "rootBasis": "Separat utfört projekt, redovisat av projektet."
+        },
+        {
+          "role": "challenges",
+          "url": "https://www.ri.se/sv/expertisomraden/cirkular-omstallning/cirkulara-kartan/stena-stal",
+          "root": "skanska-stena-flaktrum",
+          "locator": "Projektets startskott",
+          "observation": "RISE beskriver fläktrummet med återbrukad balk.",
+          "rootBasis": "Samma fläktrum som i SBUF:s projektredovisning."
+        },
+        {
+          "role": "context",
+          "url": "https://www.boverket.se/sv/byggande/cirkular-ekonomi/vagledning/barverksdelar/bedomning-skick/",
+          "root": "boverket",
+          "locator": "Befintlig dokumentation och bedömning av skick",
+          "observation": "Boverket beskriver att tillgång på dokumentation påverkar provningsomfattningen.",
+          "rootBasis": "Myndighetens vägledning, inte ett belägg för leverantörsval eller betalningsvilja."
+        }
+      ]
+    }
+  ]
+}

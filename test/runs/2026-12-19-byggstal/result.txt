@@ -1,0 +1,60 @@
+SÄNDEMAN · PILOT
+Arbetsflöde: Återbruk av stålbalkar och pelare i svenska byggprojekt
+Förslag på nästa steg, inte verifiering av källor eller efterfrågan.
+
+STAL-01 · Återbrukat konstruktionsstål har faktiskt byggts in i fler än ett svenskt projekt.
+Nästa steg: Gå vidare till ett valideringssamtal
+Köpare (hypotes): Möjlig samtalspart: entreprenörens projektledare.
+Arbetsflöde: Identifiera material, dokumentera egenskaper och följa om det faktiskt monteras.
+Angivna stödursprung: 2
+Kvar att belägga: Fallrapporter visar exempel, inte hur vanligt det är eller vem som skulle köpa ett verktyg.
+Nästa fråga: Jämför ett genomfört projekt med ett där återbruket inte blev av. Vad avgjorde?
+  Stöd: Catena beskriver fem bärande pelare till den färdigställda logistikanläggningen för San Sac.
+    https://www.catena.se/om-oss/pressrum/artiklar/eab-vinner-catenas-aterbruksjakt-med-banbrytande-stallosning/ · Inledningen och avsnittet om stålet från Karlatornet
+    Ursprung: san-sac-linkoping · Byggherrens beskrivning av det specifika projektet.
+  Stöd: EAB beskriver samma fem pelare i samma fastighet.
+    https://www.eab.se/eab-vinner-catenas-aterbruksjakt-med-banbrytande-stallosning/ · Inledningen och avsnittet om stålet från Karlatornet
+    Ursprung: san-sac-linkoping · Entreprenörens beskrivning av samma projekt, inte ett andra införande.
+  Stöd: Projektredovisningen beskriver ett fläktrum som byggdes med kvalitetssäkrat återbrukat stål.
+    https://www.sbuf.se/projektresultat/projekt?id=59d678d0-ac50-41f4-95da-0314f881a45e · Sammanfattning
+    Ursprung: skanska-stena-flaktrum · Separat utfört projekt, redovisat av projektet.
+  Stöd: RISE beskriver fläktrummet med återbrukad balk.
+    https://www.ri.se/sv/expertisomraden/cirkular-omstallning/cirkulara-kartan/stena-stal · Projektets startskott
+    Ursprung: skanska-stena-flaktrum · Samma fläktrum som i SBUF:s projektredovisning.
+  Bakgrund: NCC beskriver inventering och potential. Det citerade underlaget bevisar inte att stålet byggts in på nytt.
+    https://www.ncc.se/om-ncc/media/nyheter/nccs-storskaliga-aterbruksinventering-banar-vag-for-cirkulart-byggande/ · Inventeringens resultat för Ekelund 1
+    Ursprung: okänt (räknas inte)
+
+STAL-02 · Vägen från provningsunderlag till godkännande är ett återkommande problem som någon vill betala för att lösa.
+Nästa steg: Samla bättre belägg
+Köpare (hypotes): Möjlig köpare: entreprenör eller stålleverantör.
+Arbetsflöde: Samla spårbarhet, provningsresultat och granskningsbeslut.
+Angivna stödursprung: 0
+Kvar att belägga: Inga oberoende kundbelägg för tidsförlust, budget eller vilket steg som inte redan fungerar.
+Nästa fråga: Be två projekt visa en faktisk överlämning som bromsade arbetet och vem som bar kostnaden.
+  Bakgrund: Boverket beskriver att tillgång på dokumentation påverkar provningsomfattningen.
+    https://www.boverket.se/sv/byggande/cirkular-ekonomi/vagledning/barverksdelar/bedomning-skick/ · Befintlig dokumentation och bedömning av skick
+    Ursprung: boverket · Myndighetens vägledning, inte ett belägg för leverantörsval eller betalningsvilja.
+  Bakgrund: Projektredovisningen beskriver ett fläktrum som byggdes med kvalitetssäkrat återbrukat stål.
+    https://www.sbuf.se/projektresultat/projekt?id=59d678d0-ac50-41f4-95da-0314f881a45e · Sammanfattning
+    Ursprung: skanska-stena-flaktrum · Separat utfört projekt, redovisat av projektet.
+  Bakgrund: NCC beskriver inventering och potential. Det citerade underlaget bevisar inte att stålet byggts in på nytt.
+    https://www.ncc.se/om-ncc/media/nyheter/nccs-storskaliga-aterbruksinventering-banar-vag-for-cirkulart-byggande/ · Inventeringens resultat för Ekelund 1
+    Ursprung: okänt (räknas inte)
+
+STAL-03 · De här projekten visar användning men har inga dokumenterade exempel på kvalitetssäkring före inbyggnad.
+Nästa steg: Pröva motbeviset först
+Köpare (hypotes): Möjlig samtalspart: kvalitetsansvarig eller leverantör.
+Arbetsflöde: Jämför dokumenterat provningsunderlag med rapporterad inbyggnad.
+Angivna stödursprung: 0
+Kvar att belägga: En dokumenterad process bevisar inte att alla projekt följer samma metod.
+Nästa fråga: Stryk det generella påståendet. Undersök i stället var underlaget faktiskt brister mellan aktörerna.
+  Motbelägg: Projektet redovisar att Stena Stål kvalitetssäkrade materialet före leverans.
+    https://www.sbuf.se/projektresultat/projekt?id=59d678d0-ac50-41f4-95da-0314f881a45e · Sammanfattning
+    Ursprung: skanska-stena-flaktrum · Separat utfört projekt, redovisat av projektet.
+  Motbelägg: RISE beskriver fläktrummet med återbrukad balk.
+    https://www.ri.se/sv/expertisomraden/cirkular-omstallning/cirkulara-kartan/stena-stal · Projektets startskott
+    Ursprung: skanska-stena-flaktrum · Samma fläktrum som i SBUF:s projektredovisning.
+  Bakgrund: Boverket beskriver att tillgång på dokumentation påverkar provningsomfattningen.
+    https://www.boverket.se/sv/byggande/cirkular-ekonomi/vagledning/barverksdelar/bedomning-skick/ · Befintlig dokumentation och bedömning av skick
+    Ursprung: boverket · Myndighetens vägledning, inte ett belägg för leverantörsval eller betalningsvilja.

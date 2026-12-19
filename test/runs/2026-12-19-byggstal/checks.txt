@@ -1,0 +1,8 @@
+PASS: tre förväntade vägar i publik körning
+PASS: fyra stödtexter blir två projektursprung
+PASS: myndighetsvägledning och projektfall blir inte bevis på kundsmärta
+PASS: omordning bevarar beslut; samma indata ger samma rapport
+PASS: när ett projekt tas bort återgår beslutet till att samla belägg
+PASS: motbelägg går före två stödursprung
+PASS: samma URL med spårningsparameter och nytt ursprung avvisas
+KÄND LUCKA: två skilda URL:er om samma projekt med felaktiga ursprungs-ID:n kan ändra beslutet.
