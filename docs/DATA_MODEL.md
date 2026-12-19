@@ -132,7 +132,7 @@ provenance_root_id
 4. Every signal can be traced to events.
 5. Every hypothesis can show supporting and weakening evidence.
 6. Duplicate or syndicated documents do not create artificial evidence independence.
-7. Historical queries must respect the `as_of` cutoff.
+7. Historical queries may only use versions demonstrably available by the `as_of` cutoff. Record the version and the basis for its availability; otherwise flag a coverage gap.
 8. Stable IDs are used so signals and opportunities accumulate evidence over time instead of being recreated each run.
 
 ## Initial relational implementation

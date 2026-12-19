@@ -67,23 +67,9 @@ The Swedish layer should explain the product, research logic and architecture in
 
 Technical terms may remain in English where that is clearer, but each important concept should have a simple Swedish explanation.
 
-### D-011 — README is the live development cockpit
+### D-011 — README shows current development status
 
-The repository front page must always show the current development state clearly enough that the team can understand where Sändeman is without reading issues, chat history or commit logs.
-
-The README must always contain, near the top:
-
-- current phase / milestone
-- current status
-- exact next code task
-- milestone checklist with completed items checked off
-- what follows immediately after the current milestone
-- whether anything is blocked or waiting for a team decision
-- last-updated date
-
-**Primary maintenance rule:** any meaningful change to implementation status, architecture, milestone completion or next-step priority is not considered fully documented until the README development-status section has also been updated.
-
-The status block is for the team first. It should optimize for operational clarity rather than presentation to outsiders.
+README is the entry point for the team. Keep the current phase, implemented work, design-only work, next action, owner, and last update near the top. Show blockers when they exist. During validation, the next action can be a research task rather than a code task.
 
 ### D-012 — Every pending item must have an explicit owner
 
@@ -105,6 +91,10 @@ If Robin's input is required, make it visually explicit in the cockpit, for exam
 The cockpit must contain an **Active ownership / pending** table so everyone can immediately see who has the next move. If an owner has nothing pending, say `Nothing` / `CLEAR` rather than omitting them when they are part of the active team.
 
 This ownership rule is part of the same maintenance contract as D-011: a project-status change is not fully documented until both status and ownership are current in README.
+
+### D-013 — Manual pilot before implementation
+
+Follow the [pilot procedure](PILOT.md) before adding connectors, scoring, or a dashboard. Keep README focused on what exists, what is a proposal, the next validation step and its owner. The old sprint is not current status and does not belong in README. Preserve D-001–D-010 as design decisions, not claims of shipped features.
 
 ## Pending
 

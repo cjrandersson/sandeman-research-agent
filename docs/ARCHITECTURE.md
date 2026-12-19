@@ -1,6 +1,6 @@
 # Sändeman Core Architecture
 
-> Status: Core definition for the next implementation phase.
+> Status: design proposal, not a running implementation. The [manual pilot](PILOT.md) comes first.
 
 ## Purpose
 
@@ -102,13 +102,13 @@ Potential profiles:
 - Corporate Strategy
 - PE / Diligence
 
-The first product profile remains an open product decision.
+The first profile is Founder Opportunity, scoped to enterprise infrastructure and emerging B2B software ([D-008 and D-009](DECISIONS.md#d-008--v1-is-founder-opportunity-first)). Other profiles are out of scope for the pilot.
 
 ## Temporal architecture
 
 Historical replay is a first-class requirement, not a later analytics feature.
 
-Every research run must support an `as_of` cutoff so that no document published after the historical cutoff can influence a backtest.
+For historical replay, `as_of` limits the evidence to versions demonstrably available by that date. A publication date alone is not sufficient: a page published in 2024 may have been edited in 2026. Preserve an immutable capture or verifiable archived version with its availability evidence. If that version cannot be established, exclude it from the historical evidence and report the coverage gap. Today’s capture of an old URL may be used for a current scan, not as proof of what the system could have seen then.
 
 Required temporal fields should include at minimum:
 
@@ -145,7 +145,7 @@ This is primarily one evidence root unless separate observations independently c
 
 ## Implementation priority
 
-Before a visual dashboard, implement:
+Do not start this implementation sequence before the [manual pilot](PILOT.md) identifies a real bottleneck. If it does, implement the smallest useful part first. This list describes the longer-term architecture, not the next sprint:
 
 1. Source Registry
 2. Canonical data models

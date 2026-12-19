@@ -17,7 +17,11 @@ Primary benchmark metrics:
 - Signal stability
 - Independent evidence-root count
 
-## Internal signal vector
+## Pilot first
+
+For [the manual pilot](PILOT.md), do not compute a numeric score. Record the buyer, current workflow, independent evidence roots, strongest counterevidence and next question. An unknown origin does not add an independent root. Compare against normal research before choosing what to automate.
+
+## Candidate signal features after the pilot
 
 Each SignalCluster receives an internal feature vector.
 
