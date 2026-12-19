@@ -5,7 +5,7 @@ import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { evaluate, render } from "../src/pilot.mjs";
 
-const example = fileURLToPath(new URL("../examples/pilot.synthetic.json", import.meta.url));
+const example = fileURLToPath(new URL("./fixtures/pilot.synthetic.json", import.meta.url));
 const cli = fileURLToPath(new URL("../bin/sandeman.mjs", import.meta.url));
 const fixture = () => JSON.parse(readFileSync(example, "utf8"));
 

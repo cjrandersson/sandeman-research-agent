@@ -15,7 +15,7 @@ Jämför om något arbetssätt gav en bättre verifierbar fråga, hittade en rel
 
 ## Kör den lokala rapporten
 
-Kopiera [exempelfilen](../examples/pilot.synthetic.json) till en egen JSON-fil under `pilot-local/` (ignoreras av Git) och byt ut de fiktiva uppgifterna. Markera `synthetic: false` först när materialet inte längre är fiktivt. Kör sedan:
+Kopiera [exempelfilen](../test/fixtures/pilot.synthetic.json) till en egen JSON-fil under `pilot-local/` (ignoreras av Git) och byt ut de fiktiva uppgifterna. Markera `synthetic: false` först när materialet inte längre är fiktivt. Kör sedan:
 
 ```sh
 node bin/sandeman.mjs pilot-local/min-pilot.json
