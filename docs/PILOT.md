@@ -12,3 +12,16 @@
 ## Beslut efter testet
 
 Jämför om något arbetssätt gav en bättre verifierbar fråga, hittade en relevant källa som det andra missade eller gjorde det lättare att stryka en svag hypotes. Två pass bevisar inte marknadsbehov eller tidig upptäckt. Om Sändeman inte tillför något, bygg ingen motor. Om metoden hjälper, automatisera bara det återkommande manuella steg som faktiskt tog tid. Ingen poängmodell, källkoppling eller dashboard ingår i piloten.
+
+## Kör den lokala rapporten
+
+Kopiera [exempelfilen](../examples/pilot.synthetic.json) till en egen JSON-fil under `pilot-local/` (ignoreras av Git) och byt ut de fiktiva uppgifterna. Markera `synthetic: false` först när materialet inte längre är fiktivt. Kör sedan:
+
+```sh
+node bin/sandeman.mjs pilot-local/min-pilot.json
+```
+
+- En hypotes har ett stabilt ID, tänkt köpare, dagens arbetsflöde, största lucka och nästa fråga. Noll till tre hypoteser per fil.
+- En observation har en länk, exakt plats i källan (sida/avsnitt), vad den visar och rollen `supports`, `challenges` eller `context`. Återberättningar får samma `root` som originalet, oavsett publicist. Motivera tilldelningen i `rootBasis`. Ange `root: null` om ursprunget inte går att fastställa. Länkarna öppnas inte automatiskt.
+- Motbelägg går först. Annars ger två angivna, skilda stödursprung **valideringssamtal**; färre ger **samla bättre belägg**. Det här är en enkel arbetsregel, inte en sannolikhet, ett kvalitetsbetyg eller ett automatiskt konstaterande att källorna är oberoende.
+- Spara rapporten om du vill kunna jämföra körningarna: lägg till `> pilot-local/rapport.txt` sist i kommandot. Ingen historisk replay finns i pilotverktyget.
