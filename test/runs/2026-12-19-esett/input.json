@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "synthetic": false,
+  "scope": "Publik dokumentgranskning: eSett/NBS XML, valideringssvar och rättning",
+  "hypotheses": [
+    {
+      "id": "ESETT-01",
+      "claim": "En källbelagd förklaring av negativa ACK kan spara tid när lokal XSD-validering redan passerat.",
+      "buyer": "Integrationsansvarig hos balansansvarig aktör eller integrationsleverantör.",
+      "workflow": "Skicka XML, läs negativt ACK, slå upp orsak, rätta och skicka om. Det praktiska rättningssteget är en hypotes.",
+      "gap": "Inget oberoende incidentbelägg för frekvens, felsökningstid, lucka i befintliga verktyg eller betalningsvilja.",
+      "nextProof": "Visa senaste anonymiserade fallet som passerade lokal schemakontroll men avvisades. Vad sa ACK:et, vilket steg återstod och hur lång tid tog det?",
+      "evidence": [
+        {
+          "role": "context",
+          "url": "https://www.esett.com/app/uploads/2026/11/NBS-Handbook-v5.6.pdf#page=67",
+          "root": "esett",
+          "locator": "NBS Handbook v5.6 §5.5",
+          "observation": "eSett kontrollerar både syntax och innehåll och meddelar valideringsresultatet, exempelvis via ACK.",
+          "rootBasis": "eSett beskriver sitt eget rapporteringsflöde."
+        },
+        {
+          "role": "context",
+          "url": "https://www.esett.com/app/uploads/2024/06/Communication-Guideline.pdf#page=28",
+          "root": "esett",
+          "locator": "Communication Guideline §3.6",
+          "observation": "Riktlinjen beskriver att ett negativt ACK anger en orsak. Den visar inte hur lång tid det tar för en aktör att rätta felet.",
+          "rootBasis": "Samma systemägare som handboken, inte ett oberoende kundbelägg."
+        }
+      ]
+    },
+    {
+      "id": "ESETT-02",
+      "claim": "Det saknas helt ett befintligt testflöde för svenska Ediel-aktörer.",
+      "buyer": "Tekniskt ansvarig hos en svensk Ediel-aktör.",
+      "workflow": "Testa integrationen innan godkännande.",
+      "gap": "Edielportalens exakta täckning för den valda eSett-meddelandetypen är inte verifierad.",
+      "nextProof": "Jämför ett konkret fel med den valda aktörens befintliga portaltest, leverantörsverktyg och lokala XSD-kontroll.",
+      "evidence": [
+        {
+          "role": "challenges",
+          "url": "https://www.svk.se/aktorsportalen/it-systemsupport/anvanda-ediel/",
+          "root": "svk",
+          "locator": "Portal för Ediel-användare",
+          "observation": "Svenska kraftnät anger att relevanta Ediel-tester ingår i godkännandet av svenska Ediel-aktörer. Källan säger inte att portalen täcker alla eSett-fel.",
+          "rootBasis": "Svenska kraftnäts egen beskrivning av det svenska testflödet."
+        }
+      ]
+    },
+    {
+      "id": "ESETT-03",
+      "claim": "Det nya eSett REST-API:t är en ny kanal för inrapportering av validerat XML.",
+      "buyer": "Integrationsansvarig hos marknadsaktör.",
+      "workflow": "Välj kanal för rapportering.",
+      "gap": "API-fakta motsäger hypotesen; andra kanaler bedöms separat.",
+      "nextProof": "Stryk REST-inrapportering ur pilotscope; bekräfta vilken befintlig kanal som gäller för vald roll.",
+      "evidence": [
+        {
+          "role": "challenges",
+          "url": "https://www.esett.com/esett-api/",
+          "root": "esett",
+          "locator": "Inledningen: read-only access",
+          "observation": "eSetts REST-API är skrivskyddat; inrapportering fortsätter via befintliga kanaler.",
+          "rootBasis": "eSetts beskrivning av sin egen tjänst."
+        }
+      ]
+    }
+  ]
+}

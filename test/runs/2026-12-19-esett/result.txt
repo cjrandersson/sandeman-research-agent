@@ -1,0 +1,39 @@
+SÄNDEMAN · PILOT
+Arbetsflöde: Publik dokumentgranskning: eSett/NBS XML, valideringssvar och rättning
+Förslag på nästa steg, inte verifiering av källor eller efterfrågan.
+
+ESETT-01 · En källbelagd förklaring av negativa ACK kan spara tid när lokal XSD-validering redan passerat.
+Nästa steg: Samla bättre belägg
+Köpare (hypotes): Integrationsansvarig hos balansansvarig aktör eller integrationsleverantör.
+Arbetsflöde: Skicka XML, läs negativt ACK, slå upp orsak, rätta och skicka om. Det praktiska rättningssteget är en hypotes.
+Angivna stödursprung: 0
+Kvar att belägga: Inget oberoende incidentbelägg för frekvens, felsökningstid, lucka i befintliga verktyg eller betalningsvilja.
+Nästa fråga: Visa senaste anonymiserade fallet som passerade lokal schemakontroll men avvisades. Vad sa ACK:et, vilket steg återstod och hur lång tid tog det?
+  Bakgrund: eSett kontrollerar både syntax och innehåll och meddelar valideringsresultatet, exempelvis via ACK.
+    https://www.esett.com/app/uploads/2026/11/NBS-Handbook-v5.6.pdf#page=67 · NBS Handbook v5.6 §5.5
+    Ursprung: esett · eSett beskriver sitt eget rapporteringsflöde.
+  Bakgrund: Riktlinjen beskriver att ett negativt ACK anger en orsak. Den visar inte hur lång tid det tar för en aktör att rätta felet.
+    https://www.esett.com/app/uploads/2024/06/Communication-Guideline.pdf#page=28 · Communication Guideline §3.6
+    Ursprung: esett · Samma systemägare som handboken, inte ett oberoende kundbelägg.
+
+ESETT-02 · Det saknas helt ett befintligt testflöde för svenska Ediel-aktörer.
+Nästa steg: Pröva motbeviset först
+Köpare (hypotes): Tekniskt ansvarig hos en svensk Ediel-aktör.
+Arbetsflöde: Testa integrationen innan godkännande.
+Angivna stödursprung: 0
+Kvar att belägga: Edielportalens exakta täckning för den valda eSett-meddelandetypen är inte verifierad.
+Nästa fråga: Jämför ett konkret fel med den valda aktörens befintliga portaltest, leverantörsverktyg och lokala XSD-kontroll.
+  Motbelägg: Svenska kraftnät anger att relevanta Ediel-tester ingår i godkännandet av svenska Ediel-aktörer. Källan säger inte att portalen täcker alla eSett-fel.
+    https://www.svk.se/aktorsportalen/it-systemsupport/anvanda-ediel/ · Portal för Ediel-användare
+    Ursprung: svk · Svenska kraftnäts egen beskrivning av det svenska testflödet.
+
+ESETT-03 · Det nya eSett REST-API:t är en ny kanal för inrapportering av validerat XML.
+Nästa steg: Pröva motbeviset först
+Köpare (hypotes): Integrationsansvarig hos marknadsaktör.
+Arbetsflöde: Välj kanal för rapportering.
+Angivna stödursprung: 0
+Kvar att belägga: API-fakta motsäger hypotesen; andra kanaler bedöms separat.
+Nästa fråga: Stryk REST-inrapportering ur pilotscope; bekräfta vilken befintlig kanal som gäller för vald roll.
+  Motbelägg: eSetts REST-API är skrivskyddat; inrapportering fortsätter via befintliga kanaler.
+    https://www.esett.com/esett-api/ · Inledningen: read-only access
+    Ursprung: esett · eSetts beskrivning av sin egen tjänst.

@@ -18,11 +18,13 @@ Sändeman är en researchmetod för att hitta tidiga B2B-problem som är värda 
 Node.js 22 eller senare. Inga paket, API-nycklar eller nätverksanrop.
 
 ```sh
-node bin/sandeman.mjs examples/pilot.synthetic.json
+node bin/sandeman.mjs test/fixtures/pilot.synthetic.json
 node --test
 ```
 
 Demon visar tre utfall: samla bättre belägg, boka ett valideringssamtal eller pröva ett motbevis. Se [indata och regler](docs/PILOT.md#kör-den-lokala-rapporten). Verktyget verifierar inte källorna åt dig.
+
+Tidigare körresultat och underlag finns i [testmappen](test/README.md).
 
 ## Läs vidare
 
